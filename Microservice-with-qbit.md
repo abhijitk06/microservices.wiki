@@ -9,6 +9,7 @@ QBit is published to the maven public repo.
     <artifactId>qbit-admin</artifactId>
     <version>1.10.0.RELEASE</version>
 </dependency>
+
 <dependency>
     <groupId>io.advantageous.qbit</groupId>
     <artifactId>qbit-vertx</artifactId>
