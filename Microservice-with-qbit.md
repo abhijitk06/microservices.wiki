@@ -1,4 +1,4 @@
-# Microservices with Advantageous qbit
+Microservices with Advantageous qbit
 
 Configuring qbit in your project:
 
