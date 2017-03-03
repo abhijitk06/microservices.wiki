@@ -4,7 +4,8 @@ Configuring qbit in your project:
 
 QBit is published to the maven public repo.
 
-`<dependency>
+```xml
+<dependency>
     <groupId>io.advantageous.qbit</groupId>
     <artifactId>qbit-admin</artifactId>
     <version>1.10.0.RELEASE</version>
@@ -14,4 +15,5 @@ QBit is published to the maven public repo.
     <groupId>io.advantageous.qbit</groupId>
     <artifactId>qbit-vertx</artifactId>
     <version>1.10.0.RELEASE</version>
-</dependency>`
+</dependency>
+```
