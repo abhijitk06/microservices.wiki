@@ -1,6 +1,6 @@
-Microservices with Advantageous qbit
+# Microservices with qbit
 
-Configuring qbit in your project:
+Configuring qbit in your project using maven:
 
 QBit is published to the maven public repo.
 
